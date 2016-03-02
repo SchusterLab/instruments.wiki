@@ -7,4 +7,4 @@
 
    To address this, we are introducing a breaking change by deprecating `set_timeout` and `self.timeout`, and using `set_query_timeout` and `self.query_timeout` instead.
 
-   commit can be found here: e48f0eb9a42b8f71feeaf1bb86f3396343672c1f
+   commit can be found here: [e48f0e](https://github.com/SchusterLab/instruments/commit/292103a9b7579706e0d2f1a0db2422af109077a3)
