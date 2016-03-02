@@ -1,6 +1,6 @@
-# Change Log
+## Change Logs
 
-## v0.5.1
+### v0.5.1
 
 - change `timeout` to `query_timeout`. 
    in the original implementation, the use of `timeout` was confused, and meant different things with different instrument class. With `socket` for example, `timeout` means the time you wait before attempting connection, while what we want is a timeout for each query. 
